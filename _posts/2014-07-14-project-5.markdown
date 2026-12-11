@@ -3,11 +3,11 @@ title: School Discipline & MDR
 subtitle: Advocacy
 layout: default
 modal-id: 5
-date: 2025-07-14
+date: 2026-07-14
 img: 20.png
 thumbnail: 20.png
 alt: image-alt
-project-date: 2025
+project-date: 2026
 client: Start Bootstrap
 category: Advocacy
 description: Coming Soon
