@@ -1,0 +1,52 @@
+/**
+ * Remove space from the top and bottom header section
+ */
+@media(min-width:768px) {
+    header .intro-text {
+        padding-top: 200px;
+        padding-bottom: 100px;
+    }
+}
+
+/**
+ * Remove space from the top of the main section
+ */
+section h2.section-heading {
+    margin-top: 20px;
+}
+
+/** 
+ * Custom styles for the feedback carousel
+ */
+.slide-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    background-color: #f7c66b;
+    border: none;
+    border-radius: 50%;
+    color: #0b1f3a;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.slide-arrow:hover {
+    background-color: #0b1f3a;
+    color: white;
+    transform: scale(1.1);
+}
+
+.slide-arrow:active {
+    transform: scale(0.95);
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}

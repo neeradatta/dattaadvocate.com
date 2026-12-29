@@ -9,23 +9,20 @@
                     <span class="icon-bar"></span>
                     <span class="icon-bar"></span>
                 </button>
-                <a class="navbar-brand page-scroll" href="#page-top">{{site.title}}</a>
+                <a class="navbar-brand page-scroll" href="/">{{site.title}}</a>
             </div>
 
             <!-- Collect the nav links, forms, and other content for toggling -->
             <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
                 <ul class="nav navbar-nav navbar-right">
-                    <li class="hidden">
-                        <a href="#page-top"></a>
-                    </li>
                     <li>
-                        <a class="page-scroll" href="#services">Services</a>
+                        <a class="page-scroll" href="/services">Services</a>
                     </li>
                     <!--li>
                         <a class="page-scroll" href="#testimonies">testimonies</a>
                     </li-->
                     <li>
-                        <a class="page-scroll" href="#about">About</a>
+                        <a class="page-scroll" href="/about">About</a>
                     </li>
                     <!-- Excluding the Team layout
                     <li>
@@ -33,7 +30,10 @@
                     </li>
                     -->
                     <li>
-                        <a class="page-scroll" href="#contact">Contact</a>
+                        <a class="page-scroll" href="/testimonials">Testimonials</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="/contact">Contact</a>
                     </li>
                 </ul>
             </div>
@@ -46,15 +46,13 @@
     <header>
         <div class="container">
             <div class="intro-text">
-                <div class="intro-lead-in">IEP, 504 Plan & Special Education Advocacy</div>
-                <div class="intro-heading">HELPING FAMILIES ADVOCATE WITH CONFIDENCE</div>
-                <a href="#services" class="page-scroll btn btn-xl">HOW DATTA ADVOCATE HELPS</a>
+                {% if page.title %}
+                <div class="intro-lead-in">{{ page.title }}</div>
+                <div class="intro-heading">{{ page.subtitle }}</div>
+                {% if page.btn_text %}
+                <a href="#contact" class="page-scroll btn btn-xl">{{ page.btn_text }}</a>
+                {% endif %}
+                {% endif %}
             </div>
         </div>
     </header>
-<!--
-        {% for page in site.pages %}
-          {% if page.title %}<a class="page-link" href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>{% endif %}
-        {% endfor %}
- -->
-

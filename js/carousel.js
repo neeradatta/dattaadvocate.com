@@ -12,6 +12,18 @@ function goToSlide(index) {
     dots[index].classList.add('active');
 }
 
+// Moves back and forth between the slides
+function changeSlide(direction) {
+    const dots = document.querySelectorAll('#controls .dot');
+    const currentIndex = Array.from(dots).findIndex(dot =>
+        dot.classList.contains('active')
+    );
+
+    const nextIndex = (currentIndex + direction + dots.length) % dots.length;
+
+    goToSlide(nextIndex);
+}
+
 // Optional: Auto-play
 setInterval(() => {
     currentIndex = (currentIndex + 1) % dots.length;
