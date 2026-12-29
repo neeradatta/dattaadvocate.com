@@ -1,10 +1,16 @@
 <footer class="site-footer">
   <div class="container site-footer__inner">
-    <p>Copyright &copy; {{ site.title }} {{ 'now' | date: "%Y" }}</p>
-    <nav class="site-footer__links" aria-label="Footer navigation">
-      <a href="{{ '/privacy' | prepend: site.baseurl }}">Privacy</a>
-      <a href="{{ '/terms' | prepend: site.baseurl }}">Terms</a>
-      <a href="mailto:{{ site.email }}">Email</a>
-    </nav>
+    <div class="site-footer__contact" aria-label="Contact information">
+      <a class="site-footer__phone" href="tel:+17032027605">Call 703-202-7605</a>
+      <a class="site-footer__email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <p>Based in Fairfax County · Serving families across Virginia</p>
+    </div>
+    <div class="site-footer__bottom">
+      <p>Copyright &copy; {{ site.title }} {{ 'now' | date: "%Y" }}</p>
+      <nav class="site-footer__links" aria-label="Footer navigation">
+        <a href="{{ '/privacy' | prepend: site.baseurl }}">Privacy</a>
+        <a href="{{ '/terms' | prepend: site.baseurl }}">Terms</a>
+      </nav>
+    </div>
   </div>
 </footer>
