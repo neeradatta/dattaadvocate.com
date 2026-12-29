@@ -1,21 +1,18 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
   {% include head.html %}
-
-
-    <body id="page-top" class="index">
-
+  <body id="page-top" class="site-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     {% include header.html %}
-    {{ content }}
-    {% include contact.html %}
+    <main id="main-content" class="page-content">
+      {{ content }}
+      {% unless page.url == "/contact" or page.url == "/contact/" %}
+      {% include contact.html %}
+      {% endunless %}
+    </main>
     {% include social.html %}
     {% include footer.html %}
-    {% include modals.html %}
     {% include js.html %}
-
+    {% include seo.html %}
   </body>
-
-  {% include seo.html %}
-
 </html>

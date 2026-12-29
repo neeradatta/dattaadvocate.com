@@ -1,17 +1,10 @@
-  <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <span class="copyright">Copyright &copy; {{ site.title }} {{ 'now' | date: "%Y" }}</span>
-                </div>
-                <!-- div class="col-md-4">
-                    <ul class="list-inline quicklinks">
-                        <li><a href="#">Privacy Policy</a>
-                        </li>
-                        <li><a href="#">Terms of Use</a>
-                        </li>
-                    </ul>
-                </div-->
-            </div>
-        </div>
-    </footer>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>Copyright &copy; {{ site.title }} {{ 'now' | date: "%Y" }}</p>
+    <nav class="site-footer__links" aria-label="Footer navigation">
+      <a href="{{ '/privacy' | prepend: site.baseurl }}">Privacy</a>
+      <a href="{{ '/terms' | prepend: site.baseurl }}">Terms</a>
+      <a href="mailto:{{ site.email }}">Email</a>
+    </nav>
+  </div>
+</footer>

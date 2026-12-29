@@ -1,25 +1,19 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
   {% include head.html %}
-
-
-    <body id="page-top" class="index">
-
+  <body id="page-top" class="site-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     {% include header.html %}
-    {% include services.html %}
-    {% comment %} Excluding porfolio template {% include portfolio_grid.html %} {% endcomment %}
-    {% comment %} {% include about.html %} {% endcomment %}
-    {% comment %} Excluding the Team template {% include team.html %} {% endcomment %}
-    {% include feedback-carousel.html %}
-    {% include contact.html %}
+    <main id="main-content">
+      {% include services.html %}
+      {% include impact.html %}
+      {% include reasons.html %}
+      {% include feedback-carousel.html %}
+      {% include contact.html %}
+    </main>
     {% include social.html %}
     {% include footer.html %}
-    {% include modals.html %}
     {% include js.html %}
-
+    {% include seo.html %}
   </body>
-
-  {% include seo.html %}
-
 </html>

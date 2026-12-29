@@ -1,58 +1,23 @@
-# twocupsofchaa.github.io
+# Datta Advocate
 
-The main site for Two Cups of Chaa.
+The Jekyll site for Datta Advocate, providing trauma-informed special education advocacy to families across Virginia.
 
-## Run Local Server
+## Run locally
 
-### Updating Source Code
+```sh
+bundle exec jekyll serve
+```
 
-Run this command `npm run build` to build the source code only. Run this command `npm run watch` to build and watch for changes related to the source code (src folder). Use this if you are making changes to the core JavaScript.
+Open `http://127.0.0.1:4000` to preview the site. Build the static site with `bundle exec jekyll build`.
 
-### Run Server
+## Update site content
 
-Run this command `npm run serve` to run an instance of the web site. Use this if you are only making changes to the pages/posts.
+- Edit the homepage headline, introduction, and call-to-action in the front matter of `index.html`.
+- Edit service descriptions in `_data/services.yml`.
+- Edit impact figures and the additional housing-support note in `_data/impact.yml`.
+- Edit the navigation labels and page links in `_data/navigation.yml`.
+- Edit family quotes in `_data/feedback.yml`.
+- Edit the About, Services, Contact, Testimonials, Privacy, and Terms pages in `pages/`.
+- Edit the typeface and site colors in `_data/template.yml`. Montserrat and the gold/navy palette drive the shared theme.
 
-### View Dev Environment
-
-Open https://127.0.0.1s:4000 in a browser.
-
-## Overview
-
-### Category Folder
-
-Put a file for each unique category used in your posts.
-
-### Images Folder
-
-Put you image references here. Put them in SEPARATE FOLDERS please.
-
-### _Posts Folder
-
-This is the main folder you will add to. Copy an old post and start growing your site.
-
-<img class="img-rounded" src="/images/about/icon1.png" alt="Two Cups Of Chaa" width="100">
-<img class="img-rounded" src="/images/about/icon2.jpg" alt="Two Cups Of Chaa" width="100">
-<img class="img-rounded" src="/images/about/icon3.jpg" alt="Two Cups Of Chaa" width="100">
-<img class="img-rounded" src="/images/about/icon4.jpg" alt="Two Cups Of Chaa" width="100">
-
-## Jekyll Template
-
-Using the [Jekflix](https://jekflix.rossener.com/) template.
-
-## Help
-
-### Links vs Images
-
-Images inherit from a link format, since it's a link to the image. A link format is `[Content]` followed by `(URL)`. For a link, the `Content` is what is displayed, where the `URL` is the link for the element. Placing a `!` at the beginning of the link will change the output to an image, where the `Content` is now the alt text of the image. _(Examples shown below)_
-
-* Link (a) Element - `[Link to Dattabase Site](https://dattabase.com)`
-* Image (img) Element - `![Banister decorated with flowers](\images\portfolio\photo\decor\banister.jpg)`
-
-#### Image Link
-
-To create an image and have it function as a link, simply place the image in the `Content` area of the link template. _(Example shown below)_
-
-* `[![Banister decorated with flowers](\images\portfolio\photo\decor\banister.jpg)](https://dattabase.com)`
-
-* `![Banister decorated with flowers](\images\portfolio\photo\decor\banister.jpg)`
-  `[Click to go to Etsy Shop](https://www.etsy.com/shop/TwoCupsOfChaa)`
+Shared page structure is in `_layouts/` and `_includes/`; responsive site styles are in `_includes/css/custom.css`.

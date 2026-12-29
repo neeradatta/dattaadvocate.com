@@ -1,18 +1,14 @@
 <!DOCTYPE html>
-<html>
-
-{% include head.html %}
-
-
-<body id="page-top" class="index">
-
-  {% include terms.html %}
-
-  {% include modals.html %}
-  {% include js.html %}
-
-</body>
-
-{% include seo.html %}
-
+<html lang="en">
+  {% include head.html %}
+  <body id="page-top" class="site-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {% include header.html %}
+    <main id="main-content" class="page-content legal-content">
+      {{ content }}
+    </main>
+    {% include social.html %}
+    {% include footer.html %}
+    {% include seo.html %}
+  </body>
 </html>

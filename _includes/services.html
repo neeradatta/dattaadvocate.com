@@ -1,57 +1,19 @@
-<!-- Services Section -->
-    <section id="services">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">IEP and 504 Plan Special Education Advocacy Across Virginia</h2>
-                    <h4>Based in Fairfax County, with virtual advocacy throughout Virginia and in-person support available across Northern Virginia.</h4>
-                    <h3 class="section-subheading text-muted">Datta Advocate provides trauma-informed IEP, 504 Plan, and special education advocacy for families across Virginia. Complicated school processes, often carrying a significant emotional weight, are translated into clear, actionable steps so parents feel prepared, confident, and heard. The work centers each child’s individual needs while supporting parents with the information, preparation, and guidance they need to advocate confidently, because parents know their children best and remain their strongest advocates.</h3>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12 text-center my-5">
-                    <a href="#contact" class="page-scroll btn btn-xl">Book a Free 15‑Minute Screening</a>
-                </div>
-            </div>
-            <br>
-            <div class="row bg-light-gray">
-                <div class="col-lg-12 text-center">
-                    <br>
-                    <h4 class="section-heading">2025–2026 IMPACT</h4>
-                    <p class="text-muted"><b>97% felt more confident </b><br>Families reported increased confidence after meeting prep sessions.</p>
-                    <p class="text-muted"><b>80–85% experienced less anxiety </b><br>Most families felt noticeably less anxious about IEP and 504 meetings after recieving support.</p>
-                    <p class="text-muted"><b>95% left meetings with clear next steps </b><br>Families left meetings with an actionable plan, even when the school team was difficult or the path forward remained complicated.</p>
-                    <br>
-                    <h4>ADDITIONAL IMPACT</h4>
-                    <p class="text-muted"><b>7 families connected to housing supports </b><br>We linked seven families to housing stability resources and supported them through eviction or CPS processes; they remain housed today.</p>
-                </div>
-            </div>
-            <br>
-            <div class="row text-center">
-                <div class="col-md-4">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-graduation-cap fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="service-heading">IEP & 504 Plan Advocacy</h4>
-                    <p class="text-muted">Every student deserves an IEP or 504 Plan that reflects who they are, what they need, and what helps them access school in a meaningful way. Datta Advocate reviews services, accommodations, goals, placement, and progress with the student’s experience at the center. Parents receive clear guidance and meeting preparation so they can protect their child’s rights, elevate their child’s voice, and ensure the IEP or 504 Plan reflects the student’s strengths, needs, and lived experience.</p>
-                </div>
-                <div class="col-md-4">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-exclamation-triangle fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="service-heading">Evaluations & Behavioral Support</h4>
-                    <p class="text-muted">Students with disabilities should not lose access to education because disability-related needs were misunderstood, unsupported, or treated only as misconduct. Datta Advocate supports families navigating suspension, disciplinary removal, manifestation determination reviews, and questions about whether an IEP or 504 Plan was properly implemented. Each decision is examined through the student’s experience, educational rights, and need for appropriate support, with the student’s own voice included whenever possible.</p>
-                </div>
-                <div class="col-md-4">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-bed fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="service-heading">Meeting Preparation & Parent Strategy</h4>
-                    <p class="text-muted">Students with disabilities should not lose access to education because disability-related needs were misunderstood, unsupported, or treated only as misconduct. Datta Advocate supports families navigating suspension, disciplinary removal, Manifestation Determination Reviews (MDRs), and questions about whether an IEP or 504 Plan was properly implemented. Each decision is examined through the student’s experience, educational rights, and need for appropriate support, with the student’s own voice included whenever possible.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="services" class="section home-services">
+  <div class="container">
+    <p class="eyebrow">Thoughtful, student-centered support</p>
+    <h2 class="section-heading">Start with what your child needs.</h2>
+    <p class="section-intro">When school systems feel complicated, you deserve clear information and a partner who listens.</p>
+    <div class="service-grid">
+      {% for service in site.data.services %}
+      <article class="service-card">
+        <span class="service-card__number" aria-hidden="true">0{{ forloop.index }}</span>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.summary }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="section-link">
+      <a class="text-link" href="{{ '/services' | prepend: site.baseurl }}">Explore all services <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
