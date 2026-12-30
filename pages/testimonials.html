@@ -12,12 +12,20 @@ btn_text: Book a free 15-minute call
   <div class="container">
     <div class="testimonial-grid">
       {% for item in site.data.feedback %}
+      {% unless item.name == "BG" %}
       <article class="testimonial-card">
         <blockquote>“{{ item.message | escape }}”</blockquote>
         <p class="testimonial-card__author">{{ item.name }}</p>
         <p class="testimonial-card__location">{{ item.location }}</p>
       </article>
+      {% endunless %}
       {% endfor %}
+      {% assign bg_feedback = site.data.feedback | where: "name", "BG" | first %}
+      <article class="testimonial-card">
+        <blockquote>“{{ bg_feedback.message | escape }}”</blockquote>
+        <p class="testimonial-card__author">{{ bg_feedback.name }}</p>
+        <p class="testimonial-card__location">{{ bg_feedback.location }}</p>
+      </article>
     </div>
   </div>
 </section>

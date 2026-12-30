@@ -1,16 +1,20 @@
-{% assign featured_feedback = site.data.feedback | slice: 1, 2 %}
+{% assign as_feedback = site.data.feedback[2] %}
+{% assign northern_va_feedback = site.data.feedback[5] %}
 <section class="section testimonials-section" aria-labelledby="home-testimonials-title">
   <div class="container">
     <p class="eyebrow">In families' words</p>
-    <h2 class="section-heading" id="home-testimonials-title">You don't have to navigate this alone.</h2>
+    <h2 class="section-heading" id="home-testimonials-title">What families have shared about working together</h2>
     <div class="testimonial-grid">
-      {% for item in featured_feedback %}
       <article class="testimonial-card">
-        <blockquote>“{{ item.message | escape }}”</blockquote>
-        <p class="testimonial-card__author">{{ item.name }}</p>
-        <p class="testimonial-card__location">{{ item.location }}</p>
+        <blockquote>“{{ as_feedback.message | escape }}”</blockquote>
+        <p class="testimonial-card__author">{{ as_feedback.name }}</p>
+        <p class="testimonial-card__location">{{ as_feedback.location }}</p>
       </article>
-      {% endfor %}
+      <article class="testimonial-card">
+        <blockquote>“{{ northern_va_feedback.message | escape }}”</blockquote>
+        <p class="testimonial-card__author">{{ northern_va_feedback.name }}</p>
+        <p class="testimonial-card__location">{{ northern_va_feedback.location }}</p>
+      </article>
     </div>
     <div class="section-link">
       <a class="text-link" href="{{ '/testimonials' | prepend: site.baseurl }}">Read more family stories <span aria-hidden="true">→</span></a>
