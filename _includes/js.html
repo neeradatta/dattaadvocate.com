@@ -2,3 +2,13 @@
 <script src="{{ '/js/bootstrap.min.js' | prepend: site.baseurl }}"></script>
 <script src="{{ '/js/jqBootstrapValidation.js' | prepend: site.baseurl }}"></script>
 <script src="{{ '/js/contact_me.js' | prepend: site.baseurl }}"></script>
+<script>
+  document.addEventListener('click', function (event) {
+    var menuLink = event.target.closest('.mobile-menu__panel a');
+    var mobileMenu = menuLink && menuLink.closest('.mobile-menu');
+
+    if (mobileMenu) {
+      mobileMenu.removeAttribute('open');
+    }
+  });
+</script>
